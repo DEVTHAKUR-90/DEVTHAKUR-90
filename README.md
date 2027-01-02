@@ -12,7 +12,7 @@
 
 <br>
 
-<a href="https://dev-onweb.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/portfolio-light.svg" /><img src="assets/cards/portfolio-light.svg" height="52" alt="Portfolio" /></picture></a>
+<a href="https://devthakur.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/portfolio-light.svg" /><img src="assets/cards/portfolio-light.svg" height="52" alt="Portfolio" /></picture></a>
 
 </div>
 
